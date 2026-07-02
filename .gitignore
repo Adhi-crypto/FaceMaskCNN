@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Uploaded Images
+static/uploads/
+
+# Trained Model
+mask_detector.keras
+models/mask_detector.keras
+
+# IDE
+.vscode/
+
+# Environment
+.env
+
+# Notes
+notes.md
